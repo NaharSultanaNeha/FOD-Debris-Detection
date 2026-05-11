@@ -1,0 +1,7 @@
+path: /Users/naharsultana/Desktop/FOD_Project/datasets
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 1
+names: ['Debris']
